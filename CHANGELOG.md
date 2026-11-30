@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/vergissberlin/railwayapp-mongodb/compare/v0.2.2...v0.2.3) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update mongo docker tag to v9.0.8 ([#18](https://github.com/vergissberlin/railwayapp-mongodb/issues/18)) ([81be1c8](https://github.com/vergissberlin/railwayapp-mongodb/commit/81be1c8bd2921186f8c5fe989adf3cfcb5ab7c80))
+
 ## [0.2.2](https://github.com/vergissberlin/railwayapp-mongodb/compare/v0.2.1...v0.2.2) (2026-10-28)
 
 
